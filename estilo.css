@@ -156,8 +156,83 @@ nav#menu > a:hover {
 span#menu-burguer{
     display: none;
 }
-
 /* final das configurações de estilo do menu do site*/
+
+/* inicio das configurações de estilo do slide */
+.slider {
+    width: 800px;
+    height: 330px;
+    background-color: coral;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+    
+.slides {
+    width: 400%;
+    height: 330px;
+    display: flex;
+}
+
+.slides input{ 
+    display: none;
+}
+
+.slides {
+    width: 25%;
+    
+    
+}
+
+.slide > img {
+    width: 800px;
+    height: 100%;
+
+}
+
+.navegacao_manual {
+    position: absolute;
+    width: 800px;
+    margin-top: -12px;
+    display: flex;
+    justify-content: center;
+}
+
+.manual-btn {
+    border: 2px solid #d4d11e;
+    padding: 5px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.manual-btn:hover {
+    background-color: #d4d11e;
+}
+
+.manual-btn:not(:last-child) {
+    margin-right: 40px;
+}
+
+#radio1:checked ~ .first {
+    margin-left: 0%;
+}
+
+#radio2:checked ~ .slide {
+    margin-left: -50%;
+}
+
+#radio3:checked ~ .slide {
+    margin-left: -100%;
+}
+
+#radio4:checked ~ .slide {
+    margin-left: -150%;
+}
+
+
+/* final das configurações de estilo do slide*/
+
 
 main { /* inicio das configurações de estilo do corpo do site*/
     margin: 148px auto;
@@ -190,7 +265,7 @@ picture{
     flex-wrap: wrap;
     justify-content: center;
     gap: 15px;
-    margin-top: 10px;
+    margin-top: 75px;
     padding-bottom: 10px;
 }
 
