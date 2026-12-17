@@ -1,33 +1,112 @@
 @charset "UTF-8";
 
-@media screen and (min-width: 886px) {
+
+@media screen and (min-width: 557px) and (max-width: 912px) {
+    #segun-artigo{
+    flex-wrap: wrap;
+}
+    .slider {
+        display: none;
+    max-width: 800px;
+    height: 330px;
+    background-color: white;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
     
-    div#cntto > a > img {
-    width: 35px;
-    height: 35px;
-    margin: 0px 30px 0px 0px;
+     header > div {
+        display: grid;
+        grid-template-columns: 2.9fr 1,3fr;
+    }
+
+    div#cntto {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+    
+    div#lg > q {
+        color: #1917a3d8;
+        font-size: 16px;
+        text-align: left;
+        font-style: italic;
+        font-weight: bold;
+        text-shadow: #ebdd126f 1px 1px 0px;
+    }
+
+    div#cntto > a {
+        padding-right: 0px;
+    }
+    div#cntto {
+        margin: 30px 0px 0px 0px;
     }
 
     .rodape > a > img {
-    width: 35px;
-    height: 35px;
-    margin: 0px 20px 0px 0px;
+        width: 30px;
+        height: 35px;
+        margin: 0px 10px 0px 0px;
+    }
+
+    .rodape > p {
+        text-align: center;
+        font-size: 12px;
+        color: #000000;
+        margin: 1px auto auto auto;
+        text-indent: 0px;
     }
     
-   nav#menu > a {
-    font-style: italic;
-    font-weight: bolder;
-    padding: 0px 5px 0px 5px;
-    text-decoration: none;  
-    border-radius: 0px 0px 5px 5px;
-    color: #1917a3d8;
-    text-shadow: #ebdd126f 1px 1px 0px;
-    font-size: 18px;
+   nav#menu {/* Inicio das configurações de estilo do menu do site*/
+        display: none;
+        padding: 5px;
+        text-align: center;
+        float: right;
+        background-color: #fbfbfbab;
+        border-radius: 0px 0px 5px 5px;
+        box-shadow: #050505 0px 0px 5px;
+        float: none;
     }
     
+    nav#menu > a {
+        display: block;
+        text-decoration-line: initial;
+        font-style: italic;
+        font-weight: bolder;
+        padding: 3px;
+        text-decoration: none; 
+        background-color: none;
+        color: #1917a3d8;
+        text-shadow: #ebdd126f 1px 1px 0px;
+        transition: 0.6s;
+        font-size: 18px;
+    }
+
+    span#menu-burguer{
+        background-color: #f5f5f5ab;
+        display: block;
+        text-align: center;
+        border-radius: 5px 0px 5px 5px;
+        margin: auto auto 2px auto;
+        color: #1917a3d8;
+        text-shadow: #ebdd126f 1px 1px 0px;
+    }
+
+    span#menu-burguer:hover {
+        font-weight: bolder;
+        color: #1917a3d8;
+        text-shadow: #ebdd126f 1px 1px 0px;
+    
+    }
+    
+
 }
 
-@media screen and (min-width: 408px) and (max-width: 716px) {
+@media screen and (min-width: 408px) and (max-width: 695px) {
+    #segun-artigo{
+    flex-wrap: wrap;
+}
+    .slider {
+        display: none;
+    }
 
     h1{
         font-size: 24px;
@@ -265,7 +344,14 @@
 
 }
 
-@media screen and (min-width:353px) and (max-width: 408px){
+@media screen and (min-width:353px) and (max-width: 408px) {
+    #segun-artigo{
+    flex-wrap: wrap;
+}
+    .slider {
+        display: none;
+    }
+
     h1{
         font-size: 24px;
         font-weight: bold;
@@ -509,6 +595,13 @@
 }
 
 @media screen and (min-width: 345px) and (max-width: 353px) {
+    #segun-artigo{
+    flex-wrap: wrap;
+    }
+    .slider {
+        display: none;
+    }
+
     h1{
         font-size: 22px;
         font-weight: bold;
@@ -751,6 +844,13 @@
 }
 
 @media screen and (min-width: 317px) and (max-width: 345px) {
+    #segun-artigo{
+    flex-wrap: wrap;
+    }
+
+    .slider {
+        display: none;
+    }
 
     header > div {
         display: grid;

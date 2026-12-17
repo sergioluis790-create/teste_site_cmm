@@ -50,7 +50,8 @@
         <a href=""onclick="error()">Candidatura</a>
     </nav>
     
-    <main>
+    <main id="sliders">
+        <h1>Bem-vindo ao Centro Médico Morales</h1>
         <div class="slider">
 
             <div class="slides">
@@ -60,27 +61,26 @@
                 <input type="radio" name="radio-btn" id="radio4">
 
                 <div class="slide first">
-                    <img src="sitecentro/imagens-para-o-site/Image 2026-11-20 at 12.17.26.jpeg" alt="slide1" width="800px" height="330px">
+                    <a href="sobre_nos.html"><img src="sitecentro/imagens-para-o-site/frontcmm.png" alt="slide1"></a>
                 </div>
                 <div class="slide">
-                    <img src="sitecentro/imagens-para-o-site/WhatsApp Image 2026-11-21 at 11.25.47.jpeg" alt="slide2" width="800px" height="330px">
+                    <a href="#prim-artigo"><img src="sitecentro/imagens-para-o-site/banner2.jpg" alt="slide2"></a>
                 </div>
                 <div class="slide">
-                    <img src="sitecentro/imagens-para-o-site/Image 2026-11-20 at 12.17.45.jpeg" alt="slide3" width="800px" height="330px">
+                    <a href="#segun-artigo"><img src="sitecentro/imagens-para-o-site/banner3.jpg" alt="slide3"></a>
                 </div>
                 <div class="slide">
-                    <img src="sitecentro/imagens-para-o-site/WhatsApp Image 2026-11-21 at 11.25.48.jpeg" alt="slide4" width="800px" height="330px">
+                    <a href=""><img src="sitecentro/imagens-para-o-site/fanonovo.jpeg" alt="slide4"></a>
                 </div>
 
                 <div class="navegacao_auto">
                     
-                    <div class="auto-btn1"></div>
-                    <div class="auto-btn2"></div>
-                    <div class="auto-btn3"></div>
-                    <div class="auto-btn4"></div>
+                    <div id="auto-btn1"></div>
+                    <div id="auto-btn2"></div>
+                    <div id="auto-btn3"></div>
+                    <div id="auto-btn4"></div>
                 </div>
 
-                
             </div>
 
             <div class="navegacao_manual">
@@ -89,9 +89,58 @@
                 <label for="radio3" class="manual-btn"></label>
                 <label for="radio4" class="manual-btn"></label>
             </div>
-
         </div>
-      
+    </main>
+    <main>
+        <h2>Notícias</h2>
+        <div class="artigo-temporarios" id="prim-artigo">
+            <div class="imgs-art">
+                <img src="sitecentro/imagens-para-o-site/feliznatal.jpeg" alt=""></div>
+            <article id="artigo1" class="artigo">
+                <h3>Feliz Natal</h3>
+                <p>
+                Nesta época de partilha, união e esperança, toda a equipa do Centro Morales agradece profundamente a confiança depositada no   nosso trabalho ao longo deste ano.
+                Cuidar da sua saúde e bem-estar é a nossa maior missão e motivação diária. A todos os nossos estimados utentes, pacientes e respetivas famílias, desejamos um Natal repleto de paz, carinho e serenidade, e um Ano Novo com muita saúde e renovadas energias.
+                </p>
+            </article>
+        </div>
+                              
+        <div class="artigo-temporarios" id="segun-artigo">
+            <div class="imgs-art">
+                <img src="sitecentro/imagens-para-o-site/Image 2026-11-20 at 12.17.26.jpeg" alt="" id="imagen-seg-artigo">
+            </div>
+            <article id="artigo2" class="artigo">
+                <h2>O seu Bunefício Exclusivo Hoje</h2>
+                <p><strong>Como Funciona:</strong> Pagou com o seu cartão do Banco Sol no Centro Morales ou na Clínica Morales? O desconto é aplicado automaticamente.</p>
+                <p><strong>Economia e Cuidado:</strong> 5% de desconto imediato em consulta e exames para priorizar o seu bem-estar sem pesar no bolso.</p>
+                <p><strong>Foco na Prevenção:</strong> Um incentivo especial para realizar o seu check-up de rotina e consultas de especialidade.</p>
+            </article>
+        </div>
+
+        <div class="artigo-temporarios" id="terc-artigo">
+            <div class="imgs-art">
+                <img src="sitecentro/imagens-para-o-site/banner2.jpg" alt=""></div>
+            <article id="artigo3" class="artigo">
+                <h3>Medicina Preventiva</h3>
+                <p>
+                Aqui, a nossa missão é simples: ajudar-te a não ficar doente. <q>Prevenir é cuidar. Cuidar é viver melhor</q>.
+                </p>
+            </article>
+        </div>
+
+        <div class="artigo-temporarios" id="quart-artigo">
+            <div class="imgs-art">
+                <img src="sitecentro/imagens-para-o-site/banner3.jpg" alt=""></div>
+            <article id="artigo3" class="artigo">
+                <h3>Fármacia</h3>
+                <p>
+                Aqui, a nossa missão é simples: ajudar-te a não ficar doente. <q>Prevenir é cuidar. Cuidar é viver melhor</q>.
+                </p>
+            </article>
+        </div>
+                
+
+        <q id="bordao">Lembrete da Morales: Se sentires febre, diarreia persistente, tosse forte ou mal-estar, não te automediques. Procura a Moralea Medical Center. O diagnóstico precoce salva vidas.</q>
     </main>
 
     <footer>
