@@ -7,12 +7,12 @@
 }
     .slider {
         display: none;
-    max-width: 800px;
-    height: 330px;
-    background-color: white;
-    justify-content: center;
-    align-items: center;
-    overflow: hidden;
+        max-width: 800px;
+        height: 330px;
+        background-color: white;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
 }
     
      header > div {
@@ -60,10 +60,13 @@
         padding: 5px;
         text-align: center;
         float: right;
-        background-color: #fbfbfbab;
+        background-color: rgb(252, 252, 255);
         border-radius: 0px 0px 5px 5px;
         box-shadow: #050505 0px 0px 5px;
         float: none;
+        position:sticky;
+        top: 100px;
+        z-index: 1;
     }
     
     nav#menu > a {
@@ -78,16 +81,22 @@
         text-shadow: #ebdd126f 1px 1px 0px;
         transition: 0.6s;
         font-size: 18px;
+        position:sticky;
+        top: 100px;
+        z-index: 1;
     }
 
     span#menu-burguer{
-        background-color: #f5f5f5ab;
+        background-color: rgb(252, 252, 255);
         display: block;
         text-align: center;
         border-radius: 5px 0px 5px 5px;
         margin: auto auto 2px auto;
         color: #1917a3d8;
         text-shadow: #ebdd126f 1px 1px 0px;
+        position:sticky;
+        top: 100px;
+        z-index: 1;
     }
 
     span#menu-burguer:hover {
@@ -180,10 +189,13 @@
         padding: 5px;
         text-align: center;
         float: right;
-        background-color: #fbfbfbab;
+        background-color: rgb(252, 252, 255);
         border-radius: 0px 0px 5px 5px;
         box-shadow: #050505 0px 0px 5px;
         float: none;
+        position:sticky;
+        top: 100px;
+        z-index: 1;
     }
     
     nav#menu > a {
@@ -198,17 +210,23 @@
         text-shadow: #ebdd126f 1px 1px 0px;
         transition: 0.6s;
         font-size: 12px;
+        position:sticky;
+        top: 100px;
+        z-index: 1;
     }
     
 
     span#menu-burguer{
-        background-color: #f5f5f5ab;
+        background-color: rgb(252, 252, 255);
         display: block;
         text-align: center;
         border-radius: 5px 0px 5px 5px;
         margin: auto auto 2px auto;
         color: #1917a3d8;
         text-shadow: #ebdd126f 1px 1px 0px;
+        position:sticky;
+        top: 77px;
+        z-index: 1;
     }
 
     span#menu-burguer:hover {
@@ -223,7 +241,7 @@
         min-width: 270px;
         max-width: 800px;
         padding: 20px;
-        background-color: #f5f5f5d7;
+        background-color: #f5f5f5e4;
         border-radius: 5px 15px 5px 15px;
         box-shadow: 10px 10px 10px 10px rgba(0, 0, 0, 0.1);
     }
@@ -425,10 +443,13 @@
         padding: 5px;
         text-align: center;
         float: right;
-        background-color: #fbfbfbab;
         border-radius: 0px 0px 5px 5px;
         box-shadow: #050505 0px 0px 5px;
         float: none;
+        background-color: rgb(252, 252, 255);
+        position:sticky;
+        top: 100px;
+        z-index: 1;
     }
     
     nav#menu > a {
@@ -443,10 +464,14 @@
         text-shadow: #ebdd126f 1px 1px 0px;
         transition: 0.6s;
         font-size: 13px;
+        
     }
 
     span#menu-burguer{
-        background-color: #f5f5f5ab;
+        background-color: rgb(252, 252, 255);
+        position:sticky;
+        top: 77px;
+        z-index: 1;
         display: block;
         text-align: center;
         border-radius: 5px 0px 5px 5px;
@@ -674,10 +699,13 @@
         padding: 5px;
         text-align: center;
         float: right;
-        background-color: #fbfbfbab;
         border-radius: 0px 0px 5px 5px;
         box-shadow: #050505 0px 0px 5px;
         float: none;
+        background-color: rgb(252, 252, 255);
+        position:sticky;
+        top: 100px;
+        z-index: 1;
     }
     
     nav#menu > a {
@@ -693,7 +721,7 @@
     }
 
     span#menu-burguer{
-        background-color: #f5f5f5ab;
+        background-color: rgb(252, 252, 255);
         display: block;
         text-align: center;
         border-radius: 5px 0px 5px 5px;
@@ -713,7 +741,7 @@
         min-width: 270px;
         max-width: 800px;
         padding: 20px;
-        background-color: #f5f5f5d7;
+        background-color: #f5f5f5e7;
         border-radius: 5px 15px 5px 15px;
         box-shadow: 10px 10px 10px 10px rgba(0, 0, 0, 0.1);
     }
@@ -920,10 +948,13 @@
         padding: 5px;
         text-align: center;
         float: right;
-        background-color: #fbfbfbab;
         border-radius: 0px 0px 5px 5px;
         box-shadow: #050505 0px 0px 5px;
         float: none;
+        background-color: rgb(252, 252, 255);
+        position:sticky;
+        top: 100px;
+        z-index: 1;
     }
     
     nav#menu > a {
@@ -939,13 +970,16 @@
     }
 
     span#menu-burguer{
-        background-color: #f5f5f5ab;
         display: block;
         text-align: center;
         border-radius: 5px 0px 5px 5px;
         margin: auto auto 2px auto;
         color: #1917a3d8;
         text-shadow: #ebdd126f 1px 1px 0px;
+        background-color: rgb(252, 252, 255);
+        position:sticky;
+        top: 100px;
+        z-index: 1;
     }
 
     span#menu-burguer:hover {
@@ -959,7 +993,7 @@
         min-width: 270px;
         max-width: 800px;
         padding: 20px;
-        background-color: #f5f5f5d7;
+        background-color: #f5f5f5ea;
         border-radius: 5px 15px 5px 15px;
         box-shadow: 10px 10px 10px 10px rgba(0, 0, 0, 0.1);
     }

@@ -44,51 +44,141 @@
         <a href="corpo_clinico.html">Corpo Clínico</a>
         <a href="contato.html">Contato</a>
         <a href="localizacao.html">Localização</a>
-        <a href="noticias.html">Notícias</a>
         <a href="" onclick="error()">Agendamento</a>
         <a href=""onclick="error()">Candidatura</a>
     </nav>
     
-    <main>
-        <article>
+    <main class="mn-sliders">
+        <h1>Bem-vindo ao Centro Médico Morales</h1>
+        <div class="slider">
 
-            <h1>Bem-vindo ao Centro Médico Morales</h1>
-            <h3>Sobre Nós</h3>
-            <p><strong>Morales Medical Center - Clínica Geral, Lda.</strong> Empresa de direito Angolana, fundada em Outubro de 2014, com sede na Rua S/N - Casa nº 277, Bairro Cabolombo, Benfica, Luanda - Angola, constituida ao abrigo do Decreto nº 48/92, de 11 de Setembro, que aprova o regulamento das intituições privadas de assistência médico - sanitárias. Está registrada sob o <strong>NIF 541730729</strong>, pelo Decreto Presidencial nº 193/17, de 22 de Agosto, que aprova o regulamento sobre o licenciamento dos estabelecimentos e da actividade comercial e serviços mercantis.
-            </p>
-            <p>Contamos com dois pontos de atendimento publico, com a sede da <strong>Clínica Morales,</strong> localizada na Rua S/N - Casa nº 277, Bairro Cabolombo, Benfica (proximo à empresa Moralva Mecanizada), e o <strong>Centro Médico Morales,</strong> sito na Rua Direta do Princípal do Patriota nº 12, no Condomínio Cacilhas.
-            </p>
-            <p>Somos uma empresa dedicada a proporcionar os melhores serviços de saúde, com profissionais altamente qualificados e equipamentos modernos. Temos como característica principal o compromisso com a excelência no atendimento médico, com foco no paciente.
-            </p>
-            <p>Nosso objetivos é oferecer um ambiente acolhedor e seguro, onde cada paciente se sinta valorizado e bem cuidado. Acreditamos que a saúde é um direito fundamental e trabalhamos para garantir que todos tenham acesso a cuidados médico e medicamentosos de qualidade.
-            </p>
-            
-        </article>
-        <h2>Temos convénios com os seguintes seguros de saúde:</h2>
-         <section class="seguros">
-            
-            <div class="seguro" id="fidelidade" title="Fidelidade" ></div>
-            <div class="seguro" id="ensa" title="ENSA"></div>
-            <div class="seguro" id="saudemais" title="Saúde Mais"></div>
-            <div class="seguro" id="nossa" title="Nossa Seguros"></div>
-            <div class="seguro" id="mediplus" title="MediPlus"></div>
-            <div class="seguro" id="bic" title="BIC"></div>
-            <div class="seguro" id="metcare" title="Met Care"></div>
-            <div class="seguro" id="trevo" title="Trevo Seguro"></div>
-            <div class="seguro" id="tranquilidade" title="Tranquilidade"></div>
-            <div class="seguro" id="viva" title="VIVA Serguros"></div>
-            <div class="seguro" id="sanlam" title="Sanlam"></div>
-            <div class="seguro" id="protejja" title="Protejja Seguros"></div>
-            <div class="seguro" id="global" title=" Global Seguros"></div>
-            <div class="seguro" id="prudencial" title="Prudencial Seguros"></div>
-            <div class="seguro" id="hmc" title="HMC"></div>
-            <div class="seguro" id="unisaude" title="Unisaude"></div>
-            <div class="seguro" id="sol" title="Sol Seguros"></div>
-            <div class="seguro" id="alianca" title="Aliança Seguros"></div>
-        </section>    
-      
+            <div class="slides">
+                <input type="radio" name="radio-btn" id="radio1" checked>
+                <input type="radio" name="radio-btn" id="radio2">
+                <input type="radio" name="radio-btn" id="radio3">
+                <input type="radio" name="radio-btn" id="radio4">
+
+                <div class="slide first">
+                    <a href=""><img src="sitecentro/imagens-para-o-site/natalsolidario.jpeg" alt="slide1"></a>
+                </div>
+                <div class="slide">
+                    <a href="#terc-artigo"><img src="sitecentro/imagens-para-o-site/banner2.jpg" alt="slide2"></a>
+                </div>
+                <div class="slide">
+                    <a href="#quart-artigo"><img src="sitecentro/imagens-para-o-site/banner3.jpg" alt="slide3"></a>
+                </div>
+                <div class="slide">
+                    <a href=""><img src="sitecentro/imagens-para-o-site/fanonovo.jpeg" alt="slide4"></a>
+                </div>
+
+                <div class="navegacao_auto">
+                    
+                    <div id="auto-btn1"></div>
+                    <div id="auto-btn2"></div>
+                    <div id="auto-btn3"></div>
+                    <div id="auto-btn4"></div>
+                </div>
+
+            </div>
+
+            <div class="navegacao_manual">
+                <label for="radio1" class="manual-btn"></label>
+                <label for="radio2" class="manual-btn"></label>
+                <label for="radio3" class="manual-btn"></label>
+                <label for="radio4" class="manual-btn"></label>
+            </div>
+        </div>
     </main>
+    <main class="corpomn">
+        <h2> Artigos em Destaque</h2>
+        <div class="artigo-temporarios" id="prim-artigo">
+            <div class="imgs-art">
+                <img src="sitecentro/imagens-para-o-site/feliznatal.jpeg" alt=""></div>
+            <article id="artigo1" class="artigo">
+                <h3>Feliz Natal</h3>
+                <p>
+                Nesta época de partilha, união e esperança, toda a equipa do Centro Morales agradece profundamente a confiança depositada no   nosso trabalho ao longo deste ano.
+                Cuidar da sua saúde e bem-estar é a nossa maior missão e motivação diária. A todos os nossos estimados utentes, pacientes e respetivas famílias, desejamos um Natal repleto de paz, carinho e serenidade, e um Ano Novo com muita saúde e renovadas energias.
+                </p>
+            </article>
+        </div>
+                              
+        <div class="artigo-temporarios" id="segun-artigo">
+            <div class="imgs-art">
+                <img src="sitecentro/imagens-para-o-site/Image 2026-11-20 at 12.17.26.jpeg" alt="" id="imagen-seg-artigo">
+            </div>
+            <article id="artigo2" class="artigo">
+                <h2>O seu Bunefício Exclusivo Hoje</h2>
+                <p><strong>Como Funciona:</strong> Pagou com o seu cartão do Banco Sol no Centro Morales ou na Clínica Morales? O desconto é aplicado automaticamente.</p>
+                <p><strong>Economia e Cuidado:</strong> 5% de desconto imediato em consulta e exames para priorizar o seu bem-estar sem pesar no bolso.</p>
+                <p><strong>Foco na Prevenção:</strong> Um incentivo especial para realizar o seu check-up de rotina e consultas de especialidade.</p>
+            </article>
+        </div>
 
+        <div class="artigo-temporarios" id="terc-artigo">
+            <div class="imgs-art">
+                <img src="sitecentro/imagens-para-o-site/banner2.jpg" alt="">
+            </div>
+            <article id="texto" class="artigo3">
+                <h3>Medicina Preventiva</h3>
+                <p>
+                Para manter o corpo e a mente equilibrados e prevenir doenças, a adoção diária de hábitos simples de higiene, nutrição, movimento e vigilância médica é a base mais eficaz.
+                </p>
+                <ul>
+                    <strong>Vigilância e Cuidados Médicos</strong>
+                    <li>Faça consultas e exames de rotina. Avalie regularmente a tensão arterial, a glicemia e realize os rastreios indicados para a sua idade.</li>
+                    <li>Mantenha a vacinação em dia. Cumpra o calendário nacional de vacinação para crianças e adultos.</li>
+                    <li>Evite a automedicação. Procure um posto ou centro de saúde aos primeiros sinais de febre persistente, dores intensas ou mal-estar, sem tomar medicamentos sem orientação profissional.</li>
+                </ul>
+                <ul>
+                    <strong>Alimentação e Hidratação</strong>
+                    <li>Priorize alimentos naturais. Aumente o consumo de frutas, legumes, verduras e cereais integrais, reduzindo alimentos ultraprocessados, excesso de sal, açúcar e gorduras.</li>
+                    <li>Beba água tratada regularmente. Mantenha o organismo hidratado ao longo de todo o dia e garanta que a água para consumo esteja devidamente fervida, filtrada ou tratada para evitar infeções.</li>
+                    <li>Lave bem os alimentos. Higienize frutas e hortaliças em água limpa antes de consumir e prepare as refeições em superfícies limpas.</li>
+                </ul>
+                <ul>
+                    <strong>Exercícios Físicos e Descanso</strong>
+                    <li>Pratique atividade física regular. Procure acumular pelo menos 150 minutos de exercício moderado por semana (como caminhadas rápidas, corrida, dança ou desportos).</li>
+                    <li>Durma com qualidade. Reserve entre 7 a 9 horas de sono por noite em horários regulares para permitir a recuperação física e mental.</li>
+                    <li>Faça pausas no dia a dia. Evite ficar sentado por muitas horas seguidas e reduza o tempo excessivo em frente a ecrãs antes de dormir.</li>
+                </ul>
+                <ul>
+                    <strong>Saúde Mental e Bem-Estar</strong>
+                    <li>Gerencie o stress. Reserve alguns minutos do dia para atividades relaxantes, leitura, hobbies ou respiração profunda.</li>
+                    <li>Cultive boas relações. Mantenha contacto próximo com familiares e amigos, construindo uma rede de apoio emocional saudável.</li>
+                </ul>
+            
+            </article>
+            <button class="btn-expandir" id="btnToggle" >Ver mais</button>
+            
+        </div>
+
+        <div class="artigo-temporarios" id="quart-artigo">
+            <div class="imgs-art">
+                <img src="sitecentro/imagens-para-o-site/banner3.jpg" alt=""></div>
+            <article id="texto1" class="artigo3">
+                <h3>Fármacia</h3>
+                <p>
+                Aqui, a nossa missão é simples: ajudar-te a não ficar doente. <q>Prevenir é cuidar. Cuidar é viver melhor</q>.
+                </p>
+                <ul>
+                    <strong>Conselhos para Comprar e Usar Medicamentos com Segurança</strong>
+                    <li>Evite mercados informais e vendedores ambulantes. Nunca compre medicamentos na rua, em mercados paralelos ou em lojas sem licença farmacêutica, pois podem estar falsificados, vencidos ou mal conservados pelo calor.</li>
+                    <li>Confirme o licenciamento do local. Certifique-se de que a farmácia possui alvará sanitário visível e conta com um profissional técnico de farmácia no atendimento. Pode consultar estabelecimentos autorizados no portal da ARMED Angola.</li>
+                    <li>Inspecione a embalagem e o selo. Verifique se a caixa está bem fechada, sem sinais de violação, humidade ou rasuras, e confirme se o número de lote e a data de validade estão legíveis.</li>
+                    <li>Exija receita médica e fatura. Respeite a obrigatoriedade de receita para antibióticos e medicamentos controlados, e peça sempre o recibo de compra para garantir a rastreabilidade.</li>
+                    <li>Conserve corretamente em casa. Guarde os medicamentos longe da luz solar direta, do calor excessivo e da humidade (evite a casa de banho), mantendo-os sempre fora do alcance das crianças.</li>
+                    <li>Não reutilize receitas antigas. Um medicamento que funcionou para outra pessoa ou numa doença anterior pode ser perigoso ou ineficaz num novo episódio</li>
+                </ul>
+            </article>
+            <button class="btn-expandir" id="btnToggle1" >Ver mais</button>
+        </div>
+                
+
+        <q id="bordao"><mark>Lembrete da Morales: Se sentires febre, diarreia persistente, tosse forte ou mal-estar, não te automediques. Procura a Moralea Medical Center. O diagnóstico precoce salva vidas.</mark></q>
+        
+    </main>
+   
     <footer>
     
        <div>

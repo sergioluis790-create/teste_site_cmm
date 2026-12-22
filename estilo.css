@@ -87,12 +87,15 @@ p{
 }
 
 header {/* Inicio das configurações de estilo do cabeçalho do site*/
-    background-color: rgba(252, 252, 255, 0.658);
+    background-color: rgb(252, 252, 255);
     border-radius: 5px 5px 1px 5px;
     box-shadow: #050505 0px 0px 10px;
     padding: 5px;
     font-size: 16px;
-    margin: auto auto 3px auto;   
+    margin: auto auto 3px auto;
+    position: sticky;   
+    top: 0;
+    z-index: 1;
 }
 
 div#lg > q {
@@ -134,9 +137,12 @@ nav#menu {/* Inicio das configurações de estilo do menu do site*/
     padding: 5px;
     text-align: left;
     float: right;
-    background-color: #e4e4e4ab;
+    background-color: rgb(252, 252, 255);
     border-radius: 0px 0px 5px 5px;
     box-shadow: #050505 0px 0px 5px;
+    position:sticky;
+    top: 100px;
+    z-index: 1;
     }
     
 nav#menu > a {
@@ -160,23 +166,16 @@ nav#menu > a:hover {
     box-shadow: #ebdc12 1px 1px 10px;
 }
 
+nav#menu > a:focus-visible {
+    background-color: #ebdc12;
+}
+
 span#menu-burguer{
     display: none;
 }
 /* final das configurações de estilo do menu do site*/
 
 /* inicio das configurações de estilo do slide */
-#sliders{
-    margin-top: 148px;
-    margin-bottom:10px;
-    min-width: 270px;
-    max-width: 800px;
-    padding: 20px;
-    background-color: #f5f5f5d7;
-    border-radius: 5px 15px 5px 15px;
-    box-shadow: 10px 10px 10px 10px rgba(0, 0, 0, 0.1);
-}
-
 .slider {
     margin: auto;
     min-width: 270px;
@@ -293,7 +292,17 @@ span#menu-burguer{
 
 
 main { /* inicio das configurações de estilo do corpo do site*/
-    margin: 8px auto auto auto;
+    margin: 108px auto auto auto;
+    min-width: 270px;
+    max-width: 800px;
+    padding: 20px;
+    background-color: #f5f5f5e7;
+    border-radius: 5px 15px 5px 15px;
+    box-shadow: 10px 10px 10px 10px rgba(0, 0, 0, 0.1);
+}
+
+.mn-sliders{
+    margin: 58px auto auto auto;
     min-width: 270px;
     max-width: 800px;
     padding: 20px;
@@ -301,6 +310,14 @@ main { /* inicio das configurações de estilo do corpo do site*/
     border-radius: 5px 15px 5px 15px;
     box-shadow: 10px 10px 10px 10px rgba(0, 0, 0, 0.1);
 }
+.corpomn{ 
+    margin: 8px auto auto auto;
+    min-width: 270px;
+    max-width: 800px;
+    padding: 20px;
+    background-color: #f5f5f5d7;
+    border-radius: 5px 15px 5px 15px;
+    box-shadow: 10px 10px 10px 10px rgba(0, 0, 0, 0.1);}
 
 article {
     padding-top: 15px;
@@ -671,12 +688,19 @@ div#bloco2{
 /* final das configurações de estilo do corpo do site*/
 
 footer {/* inicio das configurações de estilo do rodapé do site*/
-    background-color: #f5f5f590;
+    background-color: rgb(252, 252, 255);
     border-radius: 5px 5px 5px 5px;
     box-shadow: #0505057a 0px 0px 10px;
     height: 50px;
     padding: 5px;
     margin-top: 5%;  
+    
+}
+
+.fixafp{
+    position: fixed;
+    bottom: 0;
+    z-index: 1;
 }
 
 .rodape > p {
@@ -716,6 +740,8 @@ div#cruz > img {
     padding: 5px;
     border-radius: 5px solid #f5f5f5e0 ;
     overflow: hidden;
+    align-items: center;
+    justify-content: center;
 }
 .imgs-art{
     position: relative;
@@ -727,9 +753,38 @@ div#cruz > img {
     width: 100%;
 }
 
-.artigo{
+.artigo {
     margin-left: 20px;
     margin-right: 20px;
+}
+
+.artigo3 {
+    margin-left: 20px;
+    margin-right: 20px;
+    max-height: 265px;
+    overflow: hidden;
+    position: relative;
+    transition: max-height 0.4s ease;
+}
+
+.artigo3::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 40px;
+    background: linear-gradient(transparent, #eeeeee);
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+.artigo3.expandido {
+    max-height: 100%;
+}
+
+.artigo3.expandido::after{
+    opacity: 0;
 }
 
 #imagen-seg-artigo {
@@ -737,8 +792,55 @@ div#cruz > img {
     height: 100%;
 }
 #segun-artigo {
-    flex-direction: row;
-    
+    flex-direction: row;   
 }
+
+.btn-expandir{
+     margin-top: 12px;
+      padding: 8px 16px;
+      background-color: #0056b3;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: bold;
+}
+.btn-expandir:hover{
+     background-color: #004494;
+    }
+
+/*Novo teste de slides inicio css */
+
+.sldp {
+    display: flex;
+    flex-direction: column;
+    max-width: 100%;
+    background-color: #f5f5f5e0;
+    padding: 5px;
+    margin: 100px auto;
+    overflow: hidden;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.todas-imagens {
+    max-width: 400px;
+    height: 270px;
+    display: flex;
+    position: relative;
+    flex-shrink: 1;
+    flex-grow: 1;
+   
+}
+
+.todas-imagens > img {
+    position: relative;
+    object-fit: contain;
+    flex-shrink: 1;
+    flex-grow: 1;
+}
+
+
 
 
