@@ -12,16 +12,27 @@ function error () {
 let count = 1;
 document.getElementById("radio1").checked = true;
 
-setInterval(function() {
-  nextImage();
-}, 3000);
+// 1. Guardamos o temporizador numa variável para o podermos controlar
+let timer = setInterval(nextImage, 3000);
 
 function nextImage() {
-  count++;
-  if (count > 4) {
-    count = 1;
-  }
-  document.getElementById("radio" + count).checked = true;
+    count++;
+    if (count > 4) {
+        count = 1;
+    }
+    document.getElementById("radio" + count).checked = true;
+}
+
+// 2. Adicionamos um ouvinte de eventos a cada um dos 4 botões de rádio
+for (let i = 1; i <= 4; i++) {
+    document.getElementById("radio" + i).addEventListener("change", function() {
+        // Atualiza o contador para o slide que o utilizador escolheu
+        count = i;
+        
+        // Para o temporizador atual e começa um novo de 3 segundos
+        clearInterval(timer);
+        timer = setInterval(nextImage, 3000);
+    });
 }
 
 const texto = document.getElementById('texto');

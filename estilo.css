@@ -697,12 +697,6 @@ footer {/* inicio das configurações de estilo do rodapé do site*/
     
 }
 
-.fixafp{
-    position: fixed;
-    bottom: 0;
-    z-index: 1;
-}
-
 .rodape > p {
     text-align: center;
     font-size: 12px;
